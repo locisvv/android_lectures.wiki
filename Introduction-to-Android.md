@@ -1,5 +1,3 @@
-# Introduction to Android
-
 Ми будемо рухати по офіційних туторіалах і гайдах Google.: 
 * [API Guides](https://developer.android.com/guide/index.html)
 * [Training](https://developer.android.com/training/index.html)  
