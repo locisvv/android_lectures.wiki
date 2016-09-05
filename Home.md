@@ -2,7 +2,7 @@
 
 ## Course structure
  Part I
-* Introduction to Android. 
+* [Introduction to Android.](https://github.com/locisvv/android_lectures/wiki/Introduction-to-Android)
 * Platform Architecture.
 * Introduction to Java programming.
 * Building your first app. 
