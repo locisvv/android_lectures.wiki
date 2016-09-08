@@ -21,10 +21,10 @@
 
 Якщо в когось будуть проблеми при налаштуванні середовище розробки - пишіть у [Issues](https://github.com/locisvv/android_lectures/issues). Тут можна створити топік із запитанням, яке ви хочете вирішити.
 
-**Кожен має зареєструється на [github.com](github.com)** - це потрібно для того щоб можна було завантажувати і зберігати свої проекти, залишати коментарі
+**Кожен має зареєструється на [github.com](https://github.com)** - це потрібно для того щоб можна було завантажувати і зберігати свої проекти, залишати коментарі
 
 
 ## English - ресурси де можна вивчити і підтягнути мову:
- 1. [lingualeo.com](lingualeo.com);
+ 1. [lingualeo.com](https://lingualeo.com);
  2. [www.learnathome.ru](https://www.learnathome.ru);
  3. [puzzle-english.com](https://puzzle-english.com);
