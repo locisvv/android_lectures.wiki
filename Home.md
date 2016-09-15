@@ -2,11 +2,10 @@
 
 ## Course structure
  Part I
-* [Introduction to Android.](https://github.com/locisvv/android_lectures/wiki/Introduction-to-Android)
-* Platform Architecture.
-* Introduction to Java programming.
-* Building your first app. 
-* Managing the Activity Lifecycle.
+* [Lesson-1. Знайомимося із Android.](https://github.com/locisvv/android_lectures/wiki/Introduction-to-Android)
+* [Lesson-2. Ваш перший проект.](https://github.com/locisvv/android_lectures/wiki/Lesson-2.-%D0%92%D0%B0%D1%88-%D0%BF%D0%B5%D1%80%D1%88%D0%B8%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
+* Lesson-3. Вчимося працювати із Activity. Activity Lifecycle.
+* ...
 * Building a Dynamic UI. Buttons, TextEdit, List and etc. 
 * Fragments. Building a Flexible UI.
 * Saving Data.
