@@ -6,6 +6,11 @@
 * [Уроки по Activities](http://startandroid.ru/ru/uroki/vse-uroki-spiskom.html) -  21 - 31 уроки.
 * [Керування життєвим циклом Activities](https://developer.android.com/training/basics/activity-lifecycle/index.html)
 * [Activities. API Guides](https://developer.android.com/guide/components/activities.html)
+* [Безопасность Android-приложений. Доклад Дмитрия Лукьяненко](https://www.youtube.com/watch?v=6Xj54AdvSls) - дуже цікаве відео по сьогоднішній лекції і не тільки. Обов'язково подивіться.
+
+
+## Open API
+* [Parsehub](https://www.parsehub.com/) - Дехто цікавився про генерацію REST API із сайтів.
 
 ## Завдання 
 
