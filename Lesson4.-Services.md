@@ -7,5 +7,5 @@
 ## Модуль
 Модуль складатиметься із тестів по java і Android. 
 * [Java tests](https://github.com/matyb/java-koans) - набори тестів Beginner(всі тести) і Intermediate(AboutCollections).
-* [Android tests] - просто декілька питань по основних компонентах: Activity, Services and Intent. 
+* Android tests - просто декілька питань по основних компонентах: Activity, Services and Intent. 
 
