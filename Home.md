@@ -9,6 +9,8 @@
 * [Lesson-5. Saving data](https://github.com/locisvv/android_lectures/wiki/Lesson5.-Content-Provider)
 
 Part II
+* [Lesson-6. DataBinding and Clean architecture principles](https://github.com/locisvv/android_lectures/wiki/Lesson6.-DataBinding-and-Clean-architecture-principles)
+* [Lesson-7. Firebase. Google Services](https://github.com/locisvv/android_lectures/wiki/Lesson7.-Firebase.-Google-services)
 * Google services: Location & Maps.
 * Graphics 2D.
 * Android game engines.
