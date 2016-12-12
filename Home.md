@@ -17,3 +17,4 @@ Part II
 * Android security.
 * Deploy app to Google Play
 
+Базова методичка - [Налаштування проекту і Authentication](https://github.com/locisvv/android_lectures/wiki/Lab-2)
