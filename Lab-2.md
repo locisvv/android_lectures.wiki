@@ -70,3 +70,9 @@ dependencies {
         firebaseAuth.addAuthStateListener(authStateListener);
     }
 ```
+Чому саме у ці методи? Тому що, нам потрібно перевірити чи користувач увійшов ще перед тим, як показати наше Activity. 
+
+Тепер вернемося до onCreate() методу, і знайдемо там `public void onAuthStateChanged`. Після реєстрації лістенера, викликається цей метод. Тут нам треба прописати поведінку програми у двох випадках:
+* Користувач заходить в першею
+* Користувач вже увійшов.
+Використаємо Firebase бібліотеку користувацьких компонентів, а саме для авторизаціх ((Firebase UI Android)[https://github.com/firebase/FirebaseUI-Android/blob/master/auth/README.md]).
