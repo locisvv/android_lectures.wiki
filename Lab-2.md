@@ -75,4 +75,66 @@ dependencies {
 Тепер вернемося до onCreate() методу, і знайдемо там `public void onAuthStateChanged`. Після реєстрації лістенера, викликається цей метод. Тут нам треба прописати поведінку програми у двох випадках:
 * Користувач заходить в першею
 * Користувач вже увійшов.
-Використаємо Firebase бібліотеку користувацьких компонентів, а саме для авторизаціх ((Firebase UI Android)[https://github.com/firebase/FirebaseUI-Android/blob/master/auth/README.md]).
+Використаємо Firebase бібліотеку користувацьких компонентів, а саме для авторизаціх ([Firebase UI Android](https://github.com/firebase/FirebaseUI-Android/blob/master/auth/README.md)).
+
+```java
+authStateListener = new FirebaseAuth.AuthStateListener() {
+    @Override
+    public void onAuthStateChanged(@NonNull FirebaseAuth firebaseAuth) {
+        FirebaseUser user = firebaseAuth.getCurrentUser();
+        if (user != null) {
+            onSignedInInitialize(user.getDisplayName());
+        } else {
+            startActivityForResult(
+                    AuthUI.getInstance()
+                            .createSignInIntentBuilder()
+                            .setIsSmartLockEnabled(false)
+                            .setProviders(Arrays.asList(new AuthUI.IdpConfig.Builder(AuthUI.EMAIL_PROVIDER).build()))
+                            .build(),
+                    RC_SIGN_IN);
+        }
+    }
+};
+```
+
+Якщо користувач вже увійшов, то все гаразд, програма може працювати далі. Якщо користувач вперше зайшов, то він має побачити форму для вводу даних, замість MainActivity. Форма вводу пароля і електроної пошти в нас уже готова у Firebase UІ, тож давайте використаємо її.
+
+```java
+startActivityForResult(
+     AuthUI.getInstance()
+         .createSignInIntentBuilder()
+         .setIsSmartLockEnabled(false)
+         .setProviders(Arrays.asList(new AuthUI.IdpConfig.Builder(AuthUI.EMAIL_PROVIDER).build())).build(),
+     RC_SIGN_IN);
+```
+
+Тут ми запускаэмо Activity із формами воду паролю і електронної пошти. Результат можна отримати із onActivityResult. Цей метод отримує результат роботи попередньої Activity. У нас може бути декілька кейсів, які нам треба обробити:
+* Користувач увійшов успішно;
+* У користувача сталася помилка при авторизації;
+* Відсутній Інтернет зв'язок;
+* Сталася якась непередбачена помилка;
+
+```java
+@Override
+public void onActivityResult(int requestCode, int resultCode, Intent data) {
+    super.onActivityResult(requestCode, resultCode, data);
+    if (requestCode == RC_SIGN_IN) {
+        if (resultCode == RESULT_OK) {
+            // Все пройшло успішно
+            Toast.makeText(this, "Signed in!", Toast.LENGTH_SHORT).show();
+        } else if (resultCode == RESULT_CANCELED) {
+            // Користувач відміним операцію входу, вийти із програми, показати повідомлення користувачу.
+            Toast.makeText(this, "Sign in canceled", Toast.LENGTH_SHORT).show();
+            finish();
+        } else if (resultCode == ResultCodes.RESULT_NO_NETWORK) {
+            //Нема доступу до Інтернета 
+            Toast.makeText(this, "No internet connection", Toast.LENGTH_SHORT).show();
+            finish();
+        } else {
+            //Сталася непердбачена помилка, вийти із програми, показати повідомлення про невдачу.
+            Toast.makeText(this, "Something is wrong", Toast.LENGTH_SHORT).show();
+            finish();
+        }
+    }
+}
+```
