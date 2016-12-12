@@ -159,6 +159,7 @@ public void onActivityResult(int requestCode, int resultCode, Intent data) {
         }
     }
 ```
+res/menu/main_menu.xml
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
